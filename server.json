@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/mortgage-rates-today-mcp",
   "title": "Mortgage Rates Today MCP",
   "description": "Mortgage rates today: Freddie Mac weekly 30 and 15 year fixed averages, history and payment math.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/mortgage-rates-today-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/mortgage-rates-today-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
